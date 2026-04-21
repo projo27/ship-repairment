@@ -15,8 +15,7 @@ class AuthLocalDataSourceImpl implements AuthLocalDataSource {
 
   @override
   Future<User> getLastUser() async {
-    return const User(id: '1', username: 'test');
-
+    return User(id: "1", username: "test");
     final prefs = await SharedPreferences.getInstance();
     final jsonString = prefs.getString(cachedUserKey);
     if (jsonString != null) {

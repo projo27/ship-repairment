@@ -4,7 +4,6 @@ import 'package:myapp/features/home/presentation/home_page.dart';
 import 'package:provider/provider.dart';
 
 import 'package:myapp/features/auth/presentation/auth_notifier.dart';
-import 'package:myapp/features/ship/presentation/ship_repair_page.dart';
 import 'package:myapp/service_locator.dart';
 
 class LoginPage extends StatelessWidget {
